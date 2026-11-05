@@ -1,0 +1,8 @@
+{
+  "name": "hello-llm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env hello-llm.mjs"
+  }
+}

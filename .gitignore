@@ -1,0 +1,6 @@
+# 密钥永不上库（双保险：hello-llm/.env 目录下已有一份）
+.env
+*.env
+
+node_modules/
+.DS_Store

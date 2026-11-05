@@ -1,0 +1,18 @@
+{
+  "name": "aistudy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello-llm": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/llm-basics/hello-llm/hello-llm.mjs",
+    "map-lab": "node projects/cs-foundation/map-lab/solution.ts",
+    "map-lab:py": "python3 projects/cs-foundation/map-lab/solution.py",
+    "lc1": "node projects/cs-foundation/week01-array-linkedlist/leetcode-1-two-sum/solution.ts",
+    "lc1:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-1-two-sum/solution.py",
+    "lc206": "node projects/cs-foundation/week01-array-linkedlist/leetcode-206-reverse-list/solution.ts",
+    "lc206:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-206-reverse-list/solution.py",
+    "lc217": "node projects/cs-foundation/week01-array-linkedlist/leetcode-217-contains-duplicate/solution.ts",
+    "lc217:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-217-contains-duplicate/solution.py",
+    "lc21": "node projects/cs-foundation/week01-array-linkedlist/leetcode-21-merge-two-sorted-lists/solution.ts",
+    "lc21:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-21-merge-two-sorted-lists/solution.py"
+  }
+}
