@@ -13,6 +13,9 @@
     "lc217": "node projects/cs-foundation/week01-array-linkedlist/leetcode-217-contains-duplicate/solution.ts",
     "lc217:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-217-contains-duplicate/solution.py",
     "lc21": "node projects/cs-foundation/week01-array-linkedlist/leetcode-21-merge-two-sorted-lists/solution.ts",
-    "lc21:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-21-merge-two-sorted-lists/solution.py"
+    "lc21:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-21-merge-two-sorted-lists/solution.py",
+    "lc141": "node projects/cs-foundation/week01-array-linkedlist/leetcode-141-linked-list-cycle/solution.ts",
+    "lc141:py": "python3 projects/cs-foundation/week01-array-linkedlist/leetcode-141-linked-list-cycle/solution.py",
+    "lc141-recall": "node projects/cs-foundation/week01-array-linkedlist/leetcode-141-linked-list-cycle/recall.ts"
   }
 }

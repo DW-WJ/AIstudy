@@ -32,9 +32,25 @@ def list_to_arr(head):
 
 
 def merge_two_lists(l1, l2):
-    # TODO: dummy 头 + 双指针（套路2 见笔记）
-    # 思路：谁小接谁前进，一条走完把另一条整段接上
-    return None  # 占位：返回空，非双空用例会 FAIL
+    # 阶段① 准备：dummy 起手（同 arr_to_list），cur 站结果尾部
+    dummy = ListNode()
+    cur = dummy
+    p1, p2 = l1, l2  # 两位选手各站各的头
+
+    # 阶段② 主循环：两条链都还有货才比（Python 里 None 是假值，直接用真值判断）
+    while p1 and p2:
+        if p1.val <= p2.val:
+            cur.next = p1  # 谁小挂谁（相等时挂 l1，保序稳定）
+            p1 = p1.next   # 胜者前进
+        else:
+            cur.next = p2
+            p2 = p2.next
+        cur = cur.next     # 挂钩走人
+
+    # 阶段③ 收尾：必有一条是 None，or 取出活着的那条整段接上
+    cur.next = p1 or p2
+
+    return dummy.next  # 阶段④：假头不进结果
 
 
 # ---- 测试 ----

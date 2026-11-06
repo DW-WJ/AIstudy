@@ -37,9 +37,28 @@ function listToArr(head: ListNode | null): number[] {
 }
 
 function mergeTwoLists(l1: ListNode | null, l2: ListNode | null): ListNode | null {
-  // TODO: dummy 头 + 双指针（套路2 见笔记）
-  // 思路：谁小接谁前进，一条走完把另一条整段接上
-  return null; // 占位：返回空，非双空用例会 FAIL
+  // 参考答案：基于你的骨架补全（dummy/指针/循环条件是你搭的，挂肉部分我补）
+  const dummy=new ListNode()
+  let cur = dummy
+  //先设置两个指针
+  let p1=l1
+  let p2=l2
+  while (p1?.val!=null&&p2?.val!=null){
+    if (p1.val <= p2.val) {
+      cur.next = p1; // 谁小挂谁（相等时挂 l1，保序稳定）
+      p1 = p1.next; // 胜者前进
+    } else {
+      cur.next = p2;
+      p2 = p2.next;
+    }
+    cur = cur.next; // 挂钩走人：cur 挪到刚挂上的节点，永远站在尾部
+  }
+
+  // 收尾：循环退出时必有一条是 null，?? 自动取出活着的那条整段接上
+  // 双空 → null??null=null；空+单 → 另一条整个挂上，不用分支
+  cur.next = p1 ?? p2;
+
+  return dummy.next; // 假头不进结果
 }
 
 // ---- 测试 ----
