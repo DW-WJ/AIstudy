@@ -6,6 +6,7 @@
     "hello-llm": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/llm-basics/hello-llm/hello-llm.mjs",
     "prompt-lab": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/lab.mjs",
     "structured-probe": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/probe-structured.mjs",
+    "fewshot": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/fewshot.mjs",
     "map-lab": "node projects/cs-foundation/map-lab/solution.ts",
     "map-lab:py": "python3 projects/cs-foundation/map-lab/solution.py",
     "lc1": "node projects/cs-foundation/week01-array-linkedlist/leetcode-1-two-sum/solution.ts",

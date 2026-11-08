@@ -11,11 +11,26 @@
 #
 # 运行：npm run lc209:py —— 现在应 FAIL，填完 TODO 变全 PASS
 
+
+import math
+
+
 def min_sub_array_len(target, numbers):
-    # TODO: 窗口三件套——① right 扩张加数 ② while 和达标：记最短 + left 收缩
-    #       ③ 初始化最短为无穷大（保证被更新）
-    # 坑位提醒：while 里是「和 >= target」才收缩，收缩后窗口可能已不达标，别多减
-    return 0  # 占位：永远返回 0，非零用例会 FAIL
+    # 纠错三处：① min 变量撞内置 min() → 改名 shortest
+    #           ② 收缩踢的是左端 → numbers[left] 不是 numbers[right]
+    #           ③ === 和 ? : 是 TS 语法 → == 和 if/else
+    left = 0
+    right = 0
+    sum = 0
+    shortest = math.inf
+    while right < len(numbers):
+        sum += numbers[right]
+        while sum >= target:
+            shortest = min(shortest, right - left + 1)
+            sum -= numbers[left]
+            left += 1
+        right += 1
+    return 0 if shortest == math.inf else shortest
 
 
 # ---- 测试 ----
@@ -23,6 +38,7 @@ def check(name, got, want):
     ok = got == want
     print(f"{'PASS' if ok else 'FAIL'} {name} -> {got}")
     return ok
+
 
 ok = True
 ok &= check("t=7 [2,3,1,2,4,3] -> 2", min_sub_array_len(7, [2, 3, 1, 2, 4, 3]), 2)

@@ -12,9 +12,18 @@
 # 运行：npm run lc167:py —— 现在应 FAIL，填完 TODO 变全 PASS
 
 def two_sum(numbers, target):
-    # TODO: 左右夹逼——while left < right 里比较和与 target 决定动哪边
-    # 坑位提醒：返回值是 1-based 下标
-    return []  # 占位：永远返回空，非空用例会 FAIL
+    # 左右夹逼（语法已按 Python 纠正：elif / -= / len() / 无分号）
+    left = 0
+    right = len(numbers) - 1
+    while left < right:
+        total = numbers[right] + numbers[left]
+        if total == target:
+            return [left + 1, right + 1]
+        elif total > target:
+            right -= 1
+        else:
+            left += 1
+    return []
 
 
 # ---- 测试 ----
