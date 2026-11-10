@@ -31,6 +31,12 @@ def arr_to_cycle(arr, pos):
 
 def has_cycle(head):
     # TODO: 快慢指针——两个指针从哪出发？各自每轮走几步？相遇说明什么、fast 落空说明什么？
+    slow = fast = head
+    while fast and fast.next:
+        slow = slow.next
+        fast = fast.next.next
+        if slow is fast:
+            return True
     return False  # 占位：无环用例会碰巧 PASS，有环用例会 FAIL
 
 
