@@ -4,3 +4,6 @@
 
 node_modules/
 .DS_Store
+
+# IDE 配置不入库
+.idea/
