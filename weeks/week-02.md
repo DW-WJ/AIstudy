@@ -11,7 +11,7 @@
 
 ## 分类 · 提示词工程（[plans/prompt-engineering.md](../plans/prompt-engineering.md)，课 1-4 已完成）
 
-- [ ] 课 5：**评测意识** —— 改 prompt 前后必须能量化对比，笔记落 `notes/prompt-engineering/04-评测意识.md`
+- [x] 课 5：**评测意识** —— 改 prompt 前后必须能量化对比，笔记落 `notes/prompt-engineering/04-评测意识.md`（2026-11-11 完成，含 v1→v2 与成本基线两组数据）
 - [ ] 实验记录：`npm run prompt-lab` / `npm run fewshot` / `npm run context-lab` 至少跑一轮，结论写进笔记
 - [ ] 检验：拿一个**真实杂乱文本任务**，优化前后输出对比有记录、能说清为什么变好
 
@@ -24,12 +24,12 @@
 
 ## 运维 · 早鸟穿插（[plans/devops.md](../plans/devops.md)，可选 · 上周遗留）
 
-- [ ] 确认本机 Docker / 环境可用，装好不配也行
+- [ ] 确认本机 Docker / 环境可用，装好不配也行 —— 2026-11-11 决定**暂不装**，移至阶段 C 运维深入前启动
 
 ## 职场提升
 
-- [ ] 周产出三选一：课 5 笔记即达标（默认落 `notes/prompt-engineering/`）
-- [ ] 补填 [week-01.md](week-01.md) 的周日复盘（上周遗留）
+- [x] 周产出三选一：课 5 笔记即达标（默认落 `notes/prompt-engineering/`）—— 2026-11-11 达成
+- [x] 补填 [week-01.md](week-01.md) 的周日复盘（上周遗留）—— 2026-11-11 教练代笔完成
 
 ## 周日复盘（2026-11-15，填这里）
 
