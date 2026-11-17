@@ -12,6 +12,8 @@ function minSubArrayLen(target: number, numbers: number[]): number {
     sum += numbers[right];
     while (sum >= target) {
       min = Math.min(min, right - left + 1);
+      sum -= numbers[left];
+      left++;
     }
     right++;
   }
