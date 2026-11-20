@@ -49,6 +49,7 @@
 ```
 AIstudy/
 ├── README.md          ← 本文件：分类地图、阶段、合并机制
+├── ROADMAP.md         ← 20 周路线 + 每类资料清单 + 当前位置（先看这个）
 ├── package.json       ← 唯一启动入口：npm run <名字>
 ├── plans/             ← 每分类一个计划文件（低频修改）
 ├── weeks/             ← 每周任务文件 week-NN.md（每周新建）
@@ -97,4 +98,5 @@ npm run hello-llm -- 你的问题   # 带参数
 
 ## 当前状态
 
+- 2026-11-20：阶段 A 第 3 周，路线与资料总览见 [ROADMAP.md](ROADMAP.md)
 - 2026-11-05：结构重构为分类制，进入第 1 周（LLM 基础起步，见 [weeks/week-01.md](weeks/week-01.md)）

@@ -11,7 +11,7 @@
 
 ## 分类 · LLM 基础（[plans/llm-basics.md](../plans/llm-basics.md)，已毕业）
 
-- [ ] 收尾抽查：流式响应**首块 role / 末块 finish_reason** 两个知识点（week-02 遗留，5 分钟口试）
+- [x] 收尾抽查：流式响应**首块 role / 末块 finish_reason** 两个知识点（week-02 遗留）—— 2026-11-17 通过；补上 `finish_reason: tool_calls` 与「中间 chunk 为 null」两点
 
 ## 慢线 · CS 硬基础（[plans/cs-foundation.md](../plans/cs-foundation.md)）
 
