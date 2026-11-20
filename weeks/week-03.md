@@ -15,7 +15,10 @@
 
 ## 慢线 · CS 硬基础（[plans/cs-foundation.md](../plans/cs-foundation.md)）
 
-- [ ] 修 `lc209-recall` 死循环：内层 `while (sum >= target)` 没动 `left`、没减 `sum`——修完 `npm run lc209-recall` 全 PASS 才算默写有效（`lc167-recall` 已 3/3 PASS）
+> **日结机制（2026-11-20 起）**：主线为主，慢线每天留作业晚上写；次日会话开头查作业（机器可判的跑 `npm run`，口述的当场验收），欠账先催，连欠 2 天停主线补慢线——规则见 README 硬规则。
+> **今晚作业（11-20）**：① 口述 LC21 dummy（「dummy 是什么、为什么 return dummy.next」，下次会话开头验收）② 白板默写滑动窗口模板 + 通读 `notes/cs-foundation/week01-数组链表.md`
+
+- [ ] 修 `lc209-recall` 死循环：内层 `while (sum >= target)` 没动 `left`、没减 `sum`——修完 `npm run lc209-recall` 全 PASS 才算默写有效（`lc167-recall` 已 3/3 PASS）—— 2026-11-20 已修复，3/3 PASS
 - [ ] **收口判定**：数组/链表类不看代码白板复述四套路（哈希 / 双指针 / 滑窗 / 反转）+ LC167/209/141/21 思路，说不出的回炉
 - [ ] **哈希表开题**：先看 1 题套路（笔记），再独立做 2 题（双语言，按练习题固定格式；候选 LC242 字母异位词 / LC349 数组交集 / LC202 快乐数，开题时定）
 
