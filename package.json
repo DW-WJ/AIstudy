@@ -26,6 +26,12 @@
     "lc167-recall": "node projects/cs-foundation/week01-array-linkedlist/leetcode-167-two-sum-ii/recall.ts",
     "lc209": "node projects/cs-foundation/week01-array-linkedlist/leetcode-209-minimum-size-subarray-sum/solution.ts",
     "lc209:py": "py -3 projects/cs-foundation/week01-array-linkedlist/leetcode-209-minimum-size-subarray-sum/solution.py",
-    "lc209-recall": "node projects/cs-foundation/week01-array-linkedlist/leetcode-209-minimum-size-subarray-sum/recall.ts"
+    "lc209-recall": "node projects/cs-foundation/week01-array-linkedlist/leetcode-209-minimum-size-subarray-sum/recall.ts",
+    "lc242": "node projects/cs-foundation/week03-hash/leetcode-242-valid-anagram/solution.ts",
+    "lc242:py": "py -3 projects/cs-foundation/week03-hash/leetcode-242-valid-anagram/solution.py",
+    "lc349": "node projects/cs-foundation/week03-hash/leetcode-349-intersection-of-two-arrays/solution.ts",
+    "lc349:py": "py -3 projects/cs-foundation/week03-hash/leetcode-349-intersection-of-two-arrays/solution.py",
+    "lc202": "node projects/cs-foundation/week03-hash/leetcode-202-happy-number/solution.ts",
+    "lc202:py": "py -3 projects/cs-foundation/week03-hash/leetcode-202-happy-number/solution.py"
   }
 }
