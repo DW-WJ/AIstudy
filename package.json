@@ -8,6 +8,7 @@
     "structured-probe": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/probe-structured.mjs",
     "fewshot": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/fewshot.mjs",
     "context-lab": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/context-lab.mjs",
+    "exam": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/exam/exam.mjs",
     "map-lab": "node projects/cs-foundation/map-lab/solution.ts",
     "map-lab:py": "py -3 projects/cs-foundation/map-lab/solution.py",
     "lc1": "node projects/cs-foundation/week01-array-linkedlist/leetcode-1-two-sum/solution.ts",
@@ -32,6 +33,8 @@
     "lc349": "node projects/cs-foundation/week03-hash/leetcode-349-intersection-of-two-arrays/solution.ts",
     "lc349:py": "py -3 projects/cs-foundation/week03-hash/leetcode-349-intersection-of-two-arrays/solution.py",
     "lc202": "node projects/cs-foundation/week03-hash/leetcode-202-happy-number/solution.ts",
-    "lc202:py": "py -3 projects/cs-foundation/week03-hash/leetcode-202-happy-number/solution.py"
+    "lc202:py": "py -3 projects/cs-foundation/week03-hash/leetcode-202-happy-number/solution.py",
+    "rag-mini": "node projects/rag/rag-mini/main.mjs",
+    "agent-demo": "node projects/agent-dev/agent-demo/main.mjs"
   }
 }
