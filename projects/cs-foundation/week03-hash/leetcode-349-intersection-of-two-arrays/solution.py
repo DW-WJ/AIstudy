@@ -16,10 +16,10 @@ def intersection(nums1, nums2):
     #   ① 把 nums1 存进 set（历史）
     #   ② 遍历 nums2，查得到 -> 收进结果
     #   ③ 结果要求去重——想想用什么存最终答案
-    set = set(nums1)
+    setData = set(nums1)
     result = set()
     for num in nums2:
-        if num in set:
+        if num in setData:
             result.add(num)
     return list(result)
 

@@ -7,7 +7,7 @@
 | 分类 | 定位 | 计划 | 阶段 | 状态 |
 |---|---|---|---|---|
 | LLM 基础 | 所有 AI 分类的公共前置 | [plans/llm-basics.md](plans/llm-basics.md) | A | 已毕业 |
-| 提示词工程 | 与模型对话的方法论 | [plans/prompt-engineering.md](plans/prompt-engineering.md) | A | 进行中 · 课 1-5 完成 |
+| 提示词工程 | 与模型对话的方法论 | [plans/prompt-engineering.md](plans/prompt-engineering.md) | A | 已毕业 |
 | RAG | 检索增强，让模型用上私有知识 | [plans/rag.md](plans/rag.md) | B | 未开始 |
 | Agent 开发 | 规划-执行-反思的自主应用 | [plans/agent-dev.md](plans/agent-dev.md) | B | 未开始 |
 | Skills | Agent 能力的封装与触发 | [plans/skills.md](plans/skills.md) | B | 未开始 |

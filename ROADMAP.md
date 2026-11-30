@@ -89,7 +89,7 @@ ChatGPT、DeepSeek 这类是**模型**（发动机）；Cursor、Qoder、WorkBud
 - [MDN · EventSource](https://developer.mozilla.org/en-US/docs/Web/API/EventSource) —— SSE 的浏览器端标准，以后做流式 UI 回来查（已实测）
 - 本空间：[notes/llm-basics/notes.md](notes/llm-basics/notes.md) + `projects/llm-basics/hello-llm/`
 
-### 提示词工程 🔄 进行中（第 3-4 周，课 1-5 已完，差 2 步毕业）
+### 提示词工程 ✅ 已毕业（2026-11-30 收口；路径留作回顾）
 
 **路径（8 步，走到第 6 步）**
 1. **指令分层与格式纪律** → ✅ 课 1，笔记 [01](notes/prompt-engineering/01-指令分层与格式纪律.md)
@@ -274,6 +274,7 @@ ChatGPT、DeepSeek 这类是**模型**（发动机）；Cursor、Qoder、WorkBud
 
 ## 当前位置
 
-- 2026-11-20：**阶段 A · 第 3 周**（[weeks/week-03.md](weeks/week-03.md)）
-- LLM 基础 ✅ 已毕业（含口试抽查）；提示词工程 🔄 提示词路径第 6 步（实验三连）待跑；CS 慢线：数组/链表白板收口中，下一步哈希表开题
+- 2026-11-30（周一）：**阶段 A 正式收口 🎉**——LLM 基础 ✅、提示词工程 ✅ 双毕业（exam 4/4 + 口头归因）
+- 慢线：数组/链表收口 ✅、哈希表开题收官（LC242/202/349 双语言全过）；29 课先修讲义已备齐（[plans/lecture-queue.md](plans/lecture-queue.md)）
+- **下一站：阶段 B · RAG 第 1 课**（`notes/rag/01-embedding与向量检索.md`），按 ROADMAP 路径 6 步走
 - 毕设素材：`outputs/thesis/`（agent-dev 与 skills 是选题富矿，避开「XX 系统设计与实现」平庸题）
