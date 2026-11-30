@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "import:agi-outpost": "node integrations/agi-outpost/import.mjs",
     "hello-llm": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/llm-basics/hello-llm/hello-llm.mjs",
     "prompt-lab": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/lab.mjs",
     "structured-probe": "node --env-file-if-exists=projects/llm-basics/hello-llm/.env projects/prompt-engineering/prompt-lab/probe-structured.mjs",
