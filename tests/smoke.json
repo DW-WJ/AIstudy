@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "journeys": [
+    {
+      "name": "总览加载",
+      "page": "index.html",
+      "steps": [
+        { "action": "open", "page": "index.html" },
+        { "action": "waitFor", "selector": "[data-testid='overview-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='overview-categories']" }
+      ],
+      "apiChecks": [
+        {
+          "operation": "list",
+          "table": "note",
+          "expect": "success",
+          "allowEmpty": true,
+          "emptySelector": "[data-testid='overview-empty']"
+        },
+        {
+          "operation": "create",
+          "table": "checkin",
+          "expect": "success",
+          "cleanup": [{ "operation": "delete", "table": "checkin" }]
+        }
+      ]
+    },
+    {
+      "name": "分类页加载",
+      "page": "category.html",
+      "steps": [
+        { "action": "open", "page": "category.html" },
+        { "action": "waitFor", "selector": "[data-testid='category-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='category-ready']" }
+      ],
+      "apiChecks": [
+        {
+          "operation": "list",
+          "table": "note",
+          "expect": "success",
+          "allowEmpty": true,
+          "emptySelector": "[data-testid='category-empty']"
+        },
+        {
+          "operation": "create",
+          "table": "category_progress",
+          "expect": "success",
+          "cleanup": [{ "operation": "delete", "table": "category_progress" }]
+        }
+      ]
+    },
+    {
+      "name": "全局搜索",
+      "page": "search.html",
+      "steps": [
+        { "action": "open", "page": "search.html" },
+        { "action": "waitFor", "selector": "[data-testid='search-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='search-ready']" }
+      ],
+      "apiChecks": [
+        {
+          "operation": "list",
+          "table": "note",
+          "expect": "success",
+          "allowEmpty": true,
+          "emptySelector": "[data-testid='search-ready']"
+        }
+      ]
+    },
+    {
+      "name": "学习计划加载",
+      "page": "progress.html",
+      "steps": [
+        { "action": "open", "page": "progress.html" },
+        { "action": "waitFor", "selector": "[data-testid='progress-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='progress-weeks']" }
+      ],
+      "apiChecks": [
+        {
+          "operation": "list",
+          "table": "task_progress",
+          "expect": "success",
+          "allowEmpty": true,
+          "emptySelector": "[data-testid='progress-ready']"
+        },
+        {
+          "operation": "create",
+          "table": "task_progress",
+          "expect": "success",
+          "cleanup": [{ "operation": "delete", "table": "task_progress" }]
+        }
+      ]
+    },
+    {
+      "name": "术语速查加载",
+      "page": "glossary.html",
+      "steps": [
+        { "action": "open", "page": "glossary.html" },
+        { "action": "waitFor", "selector": "[data-testid='glossary-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='glossary-grid']" }
+      ]
+    },
+    {
+      "name": "AI 动态加载",
+      "page": "news.html",
+      "steps": [
+        { "action": "open", "page": "news.html" },
+        { "action": "waitFor", "selector": "[data-testid='news-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='news-ready']" }
+      ]
+    },
+    {
+      "name": "Skills 集加载",
+      "page": "skills.html",
+      "steps": [
+        { "action": "open", "page": "skills.html" },
+        { "action": "waitFor", "selector": "[data-testid='skills-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='skills-bootstrap']" },
+        { "action": "expectVisible", "selector": "[data-testid='skills-ready']" }
+      ]
+    },
+    {
+      "name": "MCP 集加载",
+      "page": "mcp.html",
+      "steps": [
+        { "action": "open", "page": "mcp.html" },
+        { "action": "waitFor", "selector": "[data-testid='mcp-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='mcp-ready']" }
+      ]
+    },
+    {
+      "name": "打卡统计加载",
+      "page": "stats.html",
+      "steps": [
+        { "action": "open", "page": "stats.html" },
+        { "action": "waitFor", "selector": "[data-testid='stats-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='stats-heatmap']" }
+      ],
+      "apiChecks": [
+        {
+          "operation": "list",
+          "table": "checkin",
+          "expect": "success",
+          "allowEmpty": true,
+          "emptySelector": "[data-testid='stats-ready']"
+        },
+        {
+          "operation": "create",
+          "table": "checkin",
+          "expect": "success",
+          "cleanup": [{ "operation": "delete", "table": "checkin" }]
+        }
+      ]
+    }
+  ]
+}

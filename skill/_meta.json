@@ -1,0 +1,11 @@
+{
+  "appId": "agent-academy",
+  "version": "1.0.1",
+  "slug": "space-agent-academy",
+  "skillName": "AGI 前哨助手",
+  "skillSummary": "查询学习笔记、分类进度、20 周任务与打卡记录，回答学什么、学到哪、概念在哪。",
+  "skillDescription": "## 功能简介\n\n这是「AGI 前哨」的问答技能。用户问学习内容、进度或打卡情况时，按应用内的笔记与进度数据回答，不需要逐页翻找。技能只读，不改任何数据。\n\n## 能做什么\n\n- 查某个分类下有哪些笔记、某篇笔记讲了什么\n- 搜索标题或正文里包含某个关键词的笔记\n- 查 9 个分类各自的状态：未开始 / 进行中 / 已毕业\n- 查 20 周计划里哪一周是当前周、哪些任务还没完成\n- 查慢线打卡记录与连续天数\n\n## 数据来源\n\n只读取应用自己的 note、category_progress、task_progress、checkin 四张表，不访问外部系统。\n",
+  "categoryId": "data",
+  "skillType": "ops,manager",
+  "scopeType": "personal"
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP 集 · AGI 前哨</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./app.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body data-page="mcp">
+  <div class="layout">
+    <nav class="sidebar" data-nav></nav>
+    <main class="content-col">
+      <header class="topbar">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="打开菜单">☰</button>
+        <form class="global-search" data-search-form>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input class="search-input" type="search" name="q" placeholder="搜索笔记标题与正文…" />
+          <button class="btn sm" type="submit">搜索</button>
+        </form>
+        <a class="top-link" href="./progress.html">学习计划</a>
+      </header>
+      <div class="page" id="app">
+        <div class="loading">加载中…</div>
+      </div>
+    </main>
+  </div>
+  <script src="./vendor/vue.global.prod.js"></script>
+  <script type="module" src="./lib/shared.js"></script>
+</body>
+</html>
