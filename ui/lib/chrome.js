@@ -18,6 +18,7 @@ space.on('ready', () => {
 const PAGE_LINKS = [
   { key: 'home', href: './index.html', label: '总览' },
   { key: 'news', href: './news.html', label: 'AI 动态' },
+  { key: 'practice', href: './practice-lab.html', label: '练习场' },
   { key: 'progress', href: './progress.html', label: '学习计划' },
   { key: 'glossary', href: './glossary.html', label: '术语速查' },
   { key: 'skills', href: './skills.html', label: 'Skills 集' },

@@ -46,6 +46,6 @@ node scripts/preview.mjs
 
 ## 页面
 
-`index.html` 总览、`news.html` AI 动态、`category.html?slug=` 分类、`note.html?id=` 笔记、`search.html?q=` 搜索、`progress.html` 计划、`glossary.html` 术语、`skills.html` Skills 集、`mcp.html` MCP 集、`stats.html` 统计。
+`index.html` 总览、`news.html` AI 动态、`practice-lab.html` 练习场、`category.html?slug=` 分类、`note.html?id=` 笔记、`search.html?q=` 搜索、`progress.html` 计划、`glossary.html` 术语、`skills.html` Skills 集、`mcp.html` MCP 集、`stats.html` 统计。
 
 菜单点击由 `ui/lib/shared.js` 拦截，做无刷新切换；直链与刷新仍按整页加载。

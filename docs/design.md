@@ -156,9 +156,10 @@ agent-academy/
 | `skills.html` | 20 个 SkillHub 精选技能（含前端/后端/运维），安装提示词一键复制 |
 | `mcp.html` | 18 个常用免费 MCP Server（含邮箱/ima/腾讯文档），配置 JSON 一键复制 |
 | `news.html` | AI 新闻、GitHub 热门项目、SuperCLUE 模型排名快照 |
+| `practice-lab.html` | 练习场独立模块：12 道选择题 + 3 道算法题，独立顶栏与进度栏、Web Worker 代码执行 |
 | `stats.html` | 累计笔记、打卡、连续天数、12 周热力图、分类计数 |
 
-统一左侧栏：总览 / AI 动态 / 学习计划 / 术语速查 / Skills 集 / MCP 集 / 打卡统计 / 10 个主线分类 + 慢线；当前页高亮。
+统一左侧栏：总览 / AI 动态 / 练习场 / 学习计划 / 术语速查 / Skills 集 / MCP 集 / 打卡统计 / 10 个主线分类 + 慢线；当前页高亮。
 
 写操作：
 

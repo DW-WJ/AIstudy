@@ -129,6 +129,15 @@
       ]
     },
     {
+      "name": "练习场加载",
+      "page": "practice-lab.html",
+      "steps": [
+        { "action": "open", "page": "practice-lab.html" },
+        { "action": "waitFor", "selector": "[data-testid='practice-ready']" },
+        { "action": "expectVisible", "selector": "[data-testid='quiz-card']" }
+      ]
+    },
+    {
       "name": "打卡统计加载",
       "page": "stats.html",
       "steps": [

@@ -1,6 +1,8 @@
 const VIEWS = {
   index: () => import(`./pages/home.js?t=${Date.now()}`),
   news: () => import(`./pages/news.js?t=${Date.now()}`),
+  practice: () => import(`./pages/practice.js?t=${Date.now()}`),
+  'practice-lab': () => import(`./pages/practice.js?t=${Date.now()}`),
   category: () => import(`./pages/category.js?t=${Date.now()}`),
   note: () => import(`./pages/note.js?t=${Date.now()}`),
   search: () => import(`./pages/search.js?t=${Date.now()}`),

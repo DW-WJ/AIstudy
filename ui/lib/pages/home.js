@@ -260,6 +260,7 @@ const app = Vue.createApp({
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" :href="nextLink">继续学习</a>
+          <a class="btn btn-ghost" href="./practice-lab.html">每日一练</a>
           <a class="btn btn-ghost" href="./progress.html">查看 20 周计划</a>
         </div>
         <div class="hero-meta">
